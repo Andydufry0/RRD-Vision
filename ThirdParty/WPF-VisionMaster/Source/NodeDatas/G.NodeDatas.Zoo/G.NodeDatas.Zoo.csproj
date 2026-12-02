@@ -1,6 +1,6 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <ItemGroup>
     <ProjectReference Include="..\..\VisionMaster\G.VisionMaster.NodeData\G.VisionMaster.NodeData.csproj" />
-    <ProjectReference Include="..\..\VisionMaster\G.VisionMaster.Zoo.Videos\G.VisionMaster.Zoo.Videos.csproj" />
+    <!-- 已隐藏 G.VisionMaster.Zoo.Videos：该工程无任何代码，仅用于携带样例视频资产（不随产品分发） -->
   </ItemGroup>
 </Project>
