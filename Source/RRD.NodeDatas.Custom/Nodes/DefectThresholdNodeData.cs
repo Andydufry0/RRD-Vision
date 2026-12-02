@@ -12,14 +12,20 @@ namespace RRD.NodeDatas.Custom;
 
 /// <summary>
 /// 示例算子：灰度阈值分割。
-/// 该文件同时是新增算子的模板 —— 复制本文件，改类名、改特性、改 Invoke 里的算法即可。
 /// </summary>
 /// <remarks>
-/// 新增算子的四要素：
+/// 本文件同时是新增算子的模板。新增一个算子：
+///   1. 复制本文件到同目录，文件名改成「类名.cs」（类名以 NodeData 结尾）；
+///   2. 改类名、改 [Display(Name/GroupName/Description/Order)]；
+///   3. 换掉实现的那个分类接口（决定它在界面哪一栏）；
+///   4. 在 Invoke 的标注区内写自己的算法。
+/// 不需要注册、不需要改 sln、不需要动框架代码 —— 编译后自动出现在工具箱。
+///
+/// 四要素：
 /// 1. 继承 <see cref="OpenCVNodeDataBase"/>（自动带：输入图像源、ROI、结果图预览）；
 /// 2. 实现一个分类接口，决定它出现在界面哪一栏（见下方对照表）；
 /// 3. 类上加 [Icon] 与 [Display(Name/GroupName/Description/Order)]；
-/// 4. 重写 Invoke，写自己的算法，用 this.OK(...) / this.Error(...) 返回。
+/// 4. 重写 Invoke，写自己的算法，用 this.OK(...) / this.Error(图, "原因") 返回。
 ///
 /// 分类接口对照表（实现哪个就进哪一栏）：
 ///   IPreprocessingGroupableNodeData → 图像预处理模块
