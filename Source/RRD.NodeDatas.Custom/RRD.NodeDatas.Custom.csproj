@@ -12,6 +12,7 @@
     <!-- 引用开源视觉框架的核心库 -->
     <ProjectReference Include="..\..\ThirdParty\WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.OpenCV\G.VisionMaster.OpenCV.csproj" />
     <ProjectReference Include="..\..\ThirdParty\WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.NodeData\G.VisionMaster.NodeData.csproj" />
+    <ProjectReference Include="..\..\ThirdParty\WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.NodeGroup\G.VisionMaster.NodeGroup.csproj" />
   </ItemGroup>
 
   <ItemGroup>
