@@ -26,7 +26,6 @@
     <ProjectReference Include="..\..\VisionMaster\G.VisionMaster.DiagramData\G.VisionMaster.DiagramData.csproj" />
     <ProjectReference Include="..\..\VisionMaster\G.VisionMaster.Network\G.VisionMaster.Network.csproj" />
     <ProjectReference Include="..\..\VisionMaster\G.VisionMaster.Project\G.VisionMaster.Project.csproj" />
-    <ProjectReference Include="..\..\VisionMaster\G.VisionMaster.Zoo.Halcon\G.VisionMaster.Zoo.Halcon.csproj" />
     <ProjectReference Include="..\..\VisionMaster\G.VisionMaster.Zoo.Images\G.VisionMaster.Zoo.Images.csproj" />
     <ProjectReference Include="..\..\WPF-Control\Source\ApplicationBases\G.ApplicationBases.Default\G.ApplicationBases.Default.csproj" />
     <ProjectReference Include="..\..\WPF-Control\Source\Controls\G.Controls.ZoomBox.Extension\G.Controls.ZoomBox.Extension.csproj" />
