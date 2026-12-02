@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Product>RRD-Vision</Product>
+    <Description>RRD-Vision 工业视觉检测系统</Description>
+    <Company>RRD</Company>
+    <Copyright>Copyright © RRD 2026</Copyright>
+    <Authors>RRD</Authors>
+    <Title>RRD-Vision</Title>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0</AssemblyVersion>
+    <FileVersion>1.0.0</FileVersion>
+    <NeutralLanguage>zh-Hans</NeutralLanguage>
+    <SatelliteResourceLanguages>zh-Hans</SatelliteResourceLanguages>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <ErrorReport>none</ErrorReport>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 引用开源视觉框架主程序 -->
+    <ProjectReference Include="..\..\ThirdParty\WPF-VisionMaster\Source\Apps\G.App.VisionMaster.OpenCV\G.App.VisionMaster.OpenCV.csproj" />
+    <!-- 引用开源视觉框架核心库 -->
+    <ProjectReference Include="..\..\ThirdParty\WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.OpenCV\G.VisionMaster.OpenCV.csproj" />
+    <ProjectReference Include="..\..\ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Windows\G.Windows.Main\G.Windows.Main.csproj" />
+    <ProjectReference Include="..\..\ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.ApplicationBase\G.Extensions.ApplicationBase.csproj" />
+    <!-- 引用自定义算子库 -->
+    <ProjectReference Include="..\RRD.NodeDatas.Custom\RRD.NodeDatas.Custom.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OpenCvSharp4.runtime.win" Version="4.6.0.20220608" />
+    <PackageReference Include="OpenCvSharp4.WpfExtensions" Version="4.6.0.20220608" />
+  </ItemGroup>
+</Project>

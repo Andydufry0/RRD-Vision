@@ -1,0 +1,6 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\Base\G.Mvvm\G.Mvvm.csproj" />
+  </ItemGroup>
+  <!-- 微软字体（Segoe MDL2 / Segoe Fluent Icons）禁止再分发，运行时使用系统自带字体 -->
+</Project>
