@@ -56,7 +56,9 @@ public abstract class SettableBase : DisplayBindableBase, ISettable, ILoadable, 
         var path = this.GetDefaultPath();
         if (!File.Exists(path))
         {
-            message = "文件不存在";
+            // 首次运行：配置文件尚未生成属于正常状态，直接沿用默认值。
+            // 不返回提示文本，避免上层把"首次运行"当成错误写进日志。
+            message = null;
             return false;
         }
         message = null;

@@ -12,3 +12,7 @@ ThirdParty/WPF-VisionMaster/Source/VisionMaster/G.VisionMaster.Zoo.Halcon/Assets
 ThirdParty/WPF-VisionMaster/Source/VisionMaster/G.VisionMaster.Zoo.Images/Assets/
 ThirdParty/WPF-VisionMaster/Source/VisionMaster/G.VisionMaster.Zoo.Videos/Assets/
 stuck.dmp
+
+# 发布产物（可执行包只上传到 Release，不进源码分支）
+dist/
+dist*.zip

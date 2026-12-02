@@ -46,7 +46,9 @@ public class SettingDataService : LazyInstance<SettingDataService>, ISettingData
             try
             {
                 var r = item.Load(out message);
-                if (r == false)
+                // 首次运行时配置文件尚未生成，Load 返回 false 但不带错误信息，
+                // 此时沿用默认值即可，不写 ERROR 日志（否则每次全新部署都会刷假错误）
+                if (r == false && !string.IsNullOrEmpty(message))
                     IocLog.Instance?.Error(message);
             }
             catch (Exception ex)
