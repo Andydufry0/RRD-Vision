@@ -3,13 +3,11 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Source", "Source", "{B8EFCA5F-814F-285C-A8CB-F00F14650265}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RRD.Vision", "Source\RRD.Vision\RRD.Vision.csproj", "{4F509C0F-AE1D-486D-AEA5-1722A25CD393}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RRD.Vision", "RRD.Vision\RRD.Vision.csproj", "{4F509C0F-AE1D-486D-AEA5-1722A25CD393}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RRD.NodeDatas.Custom", "Source\RRD.NodeDatas.Custom\RRD.NodeDatas.Custom.csproj", "{433D05D3-ACF0-44EB-B0F2-ABB9D5B449D5}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RRD.CustomOperators", "CustomOperators\RRD.CustomOperators.csproj", "{433D05D3-ACF0-44EB-B0F2-ABB9D5B449D5}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ThirdParty", "ThirdParty", "{356D9C46-07F5-7F13-4EEF-5DD22B885BE8}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "WPF-VisionMaster", "WPF-VisionMaster", "{3A2AC3AD-F6E1-F4A6-108B-C39870410E4B}"
 EndProject
@@ -17,31 +15,31 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Source", "Source", "{B726EB
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Apps", "Apps", "{B2203A95-DF00-7846-6427-9C640F9C36D3}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.App.VisionMaster.OpenCV", "ThirdParty\WPF-VisionMaster\Source\Apps\G.App.VisionMaster.OpenCV\G.App.VisionMaster.OpenCV.csproj", "{DA6C77AE-CCDF-4697-A2C8-4B63D07FCA7E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.App.VisionMaster.OpenCV", "WPF-VisionMaster\Source\Apps\G.App.VisionMaster.OpenCV\G.App.VisionMaster.OpenCV.csproj", "{DA6C77AE-CCDF-4697-A2C8-4B63D07FCA7E}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "NodeDatas", "NodeDatas", "{ED19693A-AAEA-01CA-1E2E-393A45040E08}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.NodeDatas.Onnx.OpenCV", "ThirdParty\WPF-VisionMaster\Source\NodeDatas\G.NodeDatas.Onnx.OpenCV\G.NodeDatas.Onnx.OpenCV.csproj", "{2A0375B0-F0F4-4564-BD3E-76CB58B1FB6D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.NodeDatas.Onnx.OpenCV", "WPF-VisionMaster\Source\NodeDatas\G.NodeDatas.Onnx.OpenCV\G.NodeDatas.Onnx.OpenCV.csproj", "{2A0375B0-F0F4-4564-BD3E-76CB58B1FB6D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.NodeDatas.Zoo", "ThirdParty\WPF-VisionMaster\Source\NodeDatas\G.NodeDatas.Zoo\G.NodeDatas.Zoo.csproj", "{ED3A962E-4B90-413F-9F7A-6E49770C84C1}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.NodeDatas.Zoo", "WPF-VisionMaster\Source\NodeDatas\G.NodeDatas.Zoo\G.NodeDatas.Zoo.csproj", "{ED3A962E-4B90-413F-9F7A-6E49770C84C1}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "VisionMaster", "VisionMaster", "{38416A25-03F6-3909-EB80-2812284DE2CE}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.VisionMaster.DiagramData", "ThirdParty\WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.DiagramData\G.VisionMaster.DiagramData.csproj", "{32407A5B-326E-4F37-BF77-59A1053648D2}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.VisionMaster.DiagramData", "WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.DiagramData\G.VisionMaster.DiagramData.csproj", "{32407A5B-326E-4F37-BF77-59A1053648D2}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.VisionMaster.Network", "ThirdParty\WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.Network\G.VisionMaster.Network.csproj", "{CCDE0E36-F12B-450E-850F-5ECD6D16C22F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.VisionMaster.Network", "WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.Network\G.VisionMaster.Network.csproj", "{CCDE0E36-F12B-450E-850F-5ECD6D16C22F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.VisionMaster.NodeData", "ThirdParty\WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.NodeData\G.VisionMaster.NodeData.csproj", "{7DBFE067-F4B3-429E-9923-87FCB46E8C9E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.VisionMaster.NodeData", "WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.NodeData\G.VisionMaster.NodeData.csproj", "{7DBFE067-F4B3-429E-9923-87FCB46E8C9E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.VisionMaster.NodeGroup", "ThirdParty\WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.NodeGroup\G.VisionMaster.NodeGroup.csproj", "{4DC172D8-9CE3-4F8A-99D5-1CABCC305104}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.VisionMaster.NodeGroup", "WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.NodeGroup\G.VisionMaster.NodeGroup.csproj", "{4DC172D8-9CE3-4F8A-99D5-1CABCC305104}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.VisionMaster.OpenCV", "ThirdParty\WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.OpenCV\G.VisionMaster.OpenCV.csproj", "{D360BE1A-D255-46C9-BD12-57C0FF184691}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.VisionMaster.OpenCV", "WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.OpenCV\G.VisionMaster.OpenCV.csproj", "{D360BE1A-D255-46C9-BD12-57C0FF184691}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.VisionMaster.Project", "ThirdParty\WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.Project\G.VisionMaster.Project.csproj", "{ED41D5C5-A7C6-4661-913D-995422A5109F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.VisionMaster.Project", "WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.Project\G.VisionMaster.Project.csproj", "{ED41D5C5-A7C6-4661-913D-995422A5109F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.VisionMaster.ResultPresenter", "ThirdParty\WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.ResultPresenter\G.VisionMaster.ResultPresenter.csproj", "{59E2806C-10B0-4908-A0C4-650D524CD84B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.VisionMaster.ResultPresenter", "WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.ResultPresenter\G.VisionMaster.ResultPresenter.csproj", "{59E2806C-10B0-4908-A0C4-650D524CD84B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.VisionMaster.Zoo.Images", "ThirdParty\WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.Zoo.Images\G.VisionMaster.Zoo.Images.csproj", "{B8BCE83D-D0CC-4F34-8F48-15BEE8BB49DF}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.VisionMaster.Zoo.Images", "WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.Zoo.Images\G.VisionMaster.Zoo.Images.csproj", "{B8BCE83D-D0CC-4F34-8F48-15BEE8BB49DF}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "WPF-Control", "WPF-Control", "{035ACE00-76DB-BAF9-F183-664F5794B2F7}"
 EndProject
@@ -49,197 +47,197 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Source", "Source", "{5110C8
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ApplicationBases", "ApplicationBases", "{8B54696B-ECBA-A824-D773-CE7989163762}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.ApplicationBases.Default", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\ApplicationBases\G.ApplicationBases.Default\G.ApplicationBases.Default.csproj", "{DFC633FD-E72D-4605-A9F4-ECEB8751CA0C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.ApplicationBases.Default", "WPF-VisionMaster\Source\WPF-Control\Source\ApplicationBases\G.ApplicationBases.Default\G.ApplicationBases.Default.csproj", "{DFC633FD-E72D-4605-A9F4-ECEB8751CA0C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.ApplicationBases.Messages", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\ApplicationBases\G.ApplicationBases.Messages\G.ApplicationBases.Messages.csproj", "{2F7BD403-A2DC-4251-97FE-CD3AFAC4ABE5}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.ApplicationBases.Messages", "WPF-VisionMaster\Source\WPF-Control\Source\ApplicationBases\G.ApplicationBases.Messages\G.ApplicationBases.Messages.csproj", "{2F7BD403-A2DC-4251-97FE-CD3AFAC4ABE5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.ApplicationBases.Modules", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\ApplicationBases\G.ApplicationBases.Modules\G.ApplicationBases.Modules.csproj", "{8D3DE4A8-FFF1-40F3-9C73-67C2CDEB38FB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.ApplicationBases.Modules", "WPF-VisionMaster\Source\WPF-Control\Source\ApplicationBases\G.ApplicationBases.Modules\G.ApplicationBases.Modules.csproj", "{8D3DE4A8-FFF1-40F3-9C73-67C2CDEB38FB}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.ApplicationBases.Themes", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\ApplicationBases\G.ApplicationBases.Themes\G.ApplicationBases.Themes.csproj", "{5995EE8D-7513-46E4-A55B-20F7B9CCD494}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.ApplicationBases.Themes", "WPF-VisionMaster\Source\WPF-Control\Source\ApplicationBases\G.ApplicationBases.Themes\G.ApplicationBases.Themes.csproj", "{5995EE8D-7513-46E4-A55B-20F7B9CCD494}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Base", "Base", "{DCB2A147-2661-85F5-1825-0871D10645FC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Attach", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Base\G.Attach\G.Attach.csproj", "{F0284FB3-7658-4C4F-B154-F850A95B7C82}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Attach", "WPF-VisionMaster\Source\WPF-Control\Source\Base\G.Attach\G.Attach.csproj", "{F0284FB3-7658-4C4F-B154-F850A95B7C82}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.MarkupExtension", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Base\G.MarkupExtension\G.MarkupExtension.csproj", "{1C1148C4-3D64-40A0-BA9A-C7B99CA000C2}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.MarkupExtension", "WPF-VisionMaster\Source\WPF-Control\Source\Base\G.MarkupExtension\G.MarkupExtension.csproj", "{1C1148C4-3D64-40A0-BA9A-C7B99CA000C2}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Mvvm", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Base\G.Mvvm\G.Mvvm.csproj", "{BDC97717-1AC7-44BD-97FB-A4B49AC817BD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Mvvm", "WPF-VisionMaster\Source\WPF-Control\Source\Base\G.Mvvm\G.Mvvm.csproj", "{BDC97717-1AC7-44BD-97FB-A4B49AC817BD}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.ValueConverter", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Base\G.ValueConverter\G.ValueConverter.csproj", "{D7DB25F9-711F-40B6-B6B2-0A59A0E27AED}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.ValueConverter", "WPF-VisionMaster\Source\WPF-Control\Source\Base\G.ValueConverter\G.ValueConverter.csproj", "{D7DB25F9-711F-40B6-B6B2-0A59A0E27AED}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Common", "Common", "{741B0DFF-414E-123F-DD1F-F5A8EDA3D56E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Common", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Common\G.Common\G.Common.csproj", "{A0ED6B05-8F47-408D-B91A-9CFC670A8D1E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Common", "WPF-VisionMaster\Source\WPF-Control\Source\Common\G.Common\G.Common.csproj", "{A0ED6B05-8F47-408D-B91A-9CFC670A8D1E}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Controls", "Controls", "{DD1EFF68-589C-D757-38D5-BE862A512F6A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.Adorner", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.Adorner\G.Controls.Adorner.csproj", "{733719C0-D48C-4BAE-AEAC-B0835F4ED480}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.Adorner", "WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.Adorner\G.Controls.Adorner.csproj", "{733719C0-D48C-4BAE-AEAC-B0835F4ED480}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.Diagram", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.Diagram\G.Controls.Diagram.csproj", "{0F0F0B48-BAE2-4C73-9E93-B199CD3CFDCC}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.Diagram", "WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.Diagram\G.Controls.Diagram.csproj", "{0F0F0B48-BAE2-4C73-9E93-B199CD3CFDCC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.Diagram.Presenter", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.Diagram.Presenter\G.Controls.Diagram.Presenter.csproj", "{262514C9-C8F8-468B-8333-62EA65D92F29}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.Diagram.Presenter", "WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.Diagram.Presenter\G.Controls.Diagram.Presenter.csproj", "{262514C9-C8F8-468B-8333-62EA65D92F29}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.FilterBox", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.FilterBox\G.Controls.FilterBox.csproj", "{C988BEDB-FC89-4DEA-82F2-C737BA388FBD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.FilterBox", "WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.FilterBox\G.Controls.FilterBox.csproj", "{C988BEDB-FC89-4DEA-82F2-C737BA388FBD}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.Form", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.Form\G.Controls.Form.csproj", "{D89EB2AA-0EDB-4D36-8FF7-21464E55663E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.Form", "WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.Form\G.Controls.Form.csproj", "{D89EB2AA-0EDB-4D36-8FF7-21464E55663E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.Form.PropertyItem", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.Form.PropertyItem\G.Controls.Form.PropertyItem.csproj", "{BD99924C-3E17-4B14-B4E8-A4BF49FDB96A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.Form.PropertyItem", "WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.Form.PropertyItem\G.Controls.Form.PropertyItem.csproj", "{BD99924C-3E17-4B14-B4E8-A4BF49FDB96A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.GridSplitterBox", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.GridSplitterBox\G.Controls.GridSplitterBox.csproj", "{8E6B2618-E1B2-4746-8252-E4593A4EB771}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.GridSplitterBox", "WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.GridSplitterBox\G.Controls.GridSplitterBox.csproj", "{8E6B2618-E1B2-4746-8252-E4593A4EB771}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.ImageColorPicker", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.ImageColorPicker\G.Controls.ImageColorPicker.csproj", "{465B42E5-3A5B-4FFC-8DA7-BA4D0C487C40}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.ImageColorPicker", "WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.ImageColorPicker\G.Controls.ImageColorPicker.csproj", "{465B42E5-3A5B-4FFC-8DA7-BA4D0C487C40}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.NavigationBox", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.NavigationBox\G.Controls.NavigationBox.csproj", "{0B8290C0-69D1-4D21-9214-602539BB8944}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.NavigationBox", "WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.NavigationBox\G.Controls.NavigationBox.csproj", "{0B8290C0-69D1-4D21-9214-602539BB8944}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.ROIBox", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.ROIBox\G.Controls.ROIBox.csproj", "{7C7E3A0E-79A3-4E6F-B969-8E8F8146CAC5}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.ROIBox", "WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.ROIBox\G.Controls.ROIBox.csproj", "{7C7E3A0E-79A3-4E6F-B969-8E8F8146CAC5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.ZoomBox", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.ZoomBox\G.Controls.ZoomBox.csproj", "{24357BA4-2271-482F-90B8-9BA878D36062}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.ZoomBox", "WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.ZoomBox\G.Controls.ZoomBox.csproj", "{24357BA4-2271-482F-90B8-9BA878D36062}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.ZoomBox.Extension", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.ZoomBox.Extension\G.Controls.ZoomBox.Extension.csproj", "{616E7DE8-F04A-4E41-9AE0-D6CDCABD9BB7}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Controls.ZoomBox.Extension", "WPF-VisionMaster\Source\WPF-Control\Source\Controls\G.Controls.ZoomBox.Extension\G.Controls.ZoomBox.Extension.csproj", "{616E7DE8-F04A-4E41-9AE0-D6CDCABD9BB7}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Datas", "Datas", "{85199239-B9F8-2B93-9BE4-73954A6C8B9D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Data.Test", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Datas\G.Data.Test\G.Data.Test.csproj", "{E60809B2-7FF5-4E18-83D0-1951A8630B13}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Data.Test", "WPF-VisionMaster\Source\WPF-Control\Source\Datas\G.Data.Test\G.Data.Test.csproj", "{E60809B2-7FF5-4E18-83D0-1951A8630B13}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Extensions", "Extensions", "{8C28D60F-A2AF-C766-C171-8BCC33091D55}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.ApplicationBase", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.ApplicationBase\G.Extensions.ApplicationBase.csproj", "{27872D75-7DCF-46EA-8CED-AAEE8BCD02B5}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.ApplicationBase", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.ApplicationBase\G.Extensions.ApplicationBase.csproj", "{27872D75-7DCF-46EA-8CED-AAEE8BCD02B5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.AppPath", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.AppPath\G.Extensions.AppPath.csproj", "{F4D204ED-D7BB-4EE4-974A-895D21CA2C6E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.AppPath", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.AppPath\G.Extensions.AppPath.csproj", "{F4D204ED-D7BB-4EE4-974A-895D21CA2C6E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.BackgroundImage", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.BackgroundImage\G.Extensions.BackgroundImage.csproj", "{68DAE92C-87DB-414A-BF47-CE13129DF524}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.BackgroundImage", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.BackgroundImage\G.Extensions.BackgroundImage.csproj", "{68DAE92C-87DB-414A-BF47-CE13129DF524}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Behvaiors", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Behvaiors\G.Extensions.Behvaiors.csproj", "{5634C424-D5E3-40D3-9DFD-44010C5DB0AF}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Behvaiors", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Behvaiors\G.Extensions.Behvaiors.csproj", "{5634C424-D5E3-40D3-9DFD-44010C5DB0AF}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Command", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Command\G.Extensions.Command.csproj", "{50F08F1E-43C0-43DC-B788-7DBF559F4F1B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Command", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Command\G.Extensions.Command.csproj", "{50F08F1E-43C0-43DC-B788-7DBF559F4F1B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Common", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Common\G.Extensions.Common.csproj", "{65C1F797-EA83-4F75-B328-EE773E7B2F05}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Common", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Common\G.Extensions.Common.csproj", "{65C1F797-EA83-4F75-B328-EE773E7B2F05}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.DataBase", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.DataBase\G.Extensions.DataBase.csproj", "{3976F354-546D-41D0-A7C8-6B699E8A90DD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.DataBase", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.DataBase\G.Extensions.DataBase.csproj", "{3976F354-546D-41D0-A7C8-6B699E8A90DD}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.FontIcon", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.FontIcon\G.Extensions.FontIcon.csproj", "{BC34EE7B-8D66-4E52-8D34-9D9F44A22C2D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.FontIcon", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.FontIcon\G.Extensions.FontIcon.csproj", "{BC34EE7B-8D66-4E52-8D34-9D9F44A22C2D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Geometry", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Geometry\G.Extensions.Geometry.csproj", "{760956E9-A6A6-4F4D-9521-94683E117233}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Geometry", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Geometry\G.Extensions.Geometry.csproj", "{760956E9-A6A6-4F4D-9521-94683E117233}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Log4net", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Log4net\G.Extensions.Log4net.csproj", "{8181C15F-4BEF-488B-A8C1-0C2FB1EA10C9}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Log4net", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Log4net\G.Extensions.Log4net.csproj", "{8181C15F-4BEF-488B-A8C1-0C2FB1EA10C9}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Mail", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Mail\G.Extensions.Mail.csproj", "{5926D168-A90E-4C9A-B956-668B9B560C12}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Mail", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Mail\G.Extensions.Mail.csproj", "{5926D168-A90E-4C9A-B956-668B9B560C12}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Mvvm", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Mvvm\G.Extensions.Mvvm.csproj", "{AB49207D-8C1D-4327-876B-3F3D28B15057}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Mvvm", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Mvvm\G.Extensions.Mvvm.csproj", "{AB49207D-8C1D-4327-876B-3F3D28B15057}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.NewtonsoftJson", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.NewtonsoftJson\G.Extensions.NewtonsoftJson.csproj", "{EA2B0616-D34F-4B41-8149-853579D3A116}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.NewtonsoftJson", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.NewtonsoftJson\G.Extensions.NewtonsoftJson.csproj", "{EA2B0616-D34F-4B41-8149-853579D3A116}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.OpenFolderDialog", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.OpenFolderDialog\G.Extensions.OpenFolderDialog.csproj", "{AC133DD2-5E69-4D94-83ED-741F24971521}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.OpenFolderDialog", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.OpenFolderDialog\G.Extensions.OpenFolderDialog.csproj", "{AC133DD2-5E69-4D94-83ED-741F24971521}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Setting", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Setting\G.Extensions.Setting.csproj", "{F05F386A-452D-455B-8A45-B379C157CF80}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Setting", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Setting\G.Extensions.Setting.csproj", "{F05F386A-452D-455B-8A45-B379C157CF80}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.StoryBoard", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.StoryBoard\G.Extensions.StoryBoard.csproj", "{693404EE-EAAC-4F9B-A6CE-9AAF8B5CA8B6}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.StoryBoard", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.StoryBoard\G.Extensions.StoryBoard.csproj", "{693404EE-EAAC-4F9B-A6CE-9AAF8B5CA8B6}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.TextJsonable", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.TextJsonable\G.Extensions.TextJsonable.csproj", "{35C9F2F1-CD87-4962-B653-B6CA73A3482B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.TextJsonable", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.TextJsonable\G.Extensions.TextJsonable.csproj", "{35C9F2F1-CD87-4962-B653-B6CA73A3482B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.TypeConverter", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.TypeConverter\G.Extensions.TypeConverter.csproj", "{AD6EF78D-F87A-43C8-946A-02522028DD9E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.TypeConverter", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.TypeConverter\G.Extensions.TypeConverter.csproj", "{AD6EF78D-F87A-43C8-946A-02522028DD9E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Validation", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Validation\G.Extensions.Validation.csproj", "{2BEEC4AE-4752-4E57-91B0-F8CE00018527}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.Validation", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.Validation\G.Extensions.Validation.csproj", "{2BEEC4AE-4752-4E57-91B0-F8CE00018527}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.ValueConverter", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.ValueConverter\G.Extensions.ValueConverter.csproj", "{FADB57FD-8807-481F-AC7A-C24632BC6D55}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.ValueConverter", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.ValueConverter\G.Extensions.ValueConverter.csproj", "{FADB57FD-8807-481F-AC7A-C24632BC6D55}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.XmlSerialize", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.XmlSerialize\G.Extensions.XmlSerialize.csproj", "{AB6D33C9-F238-4F6C-B027-1E3DAE66C9B9}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Extensions.XmlSerialize", "WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.XmlSerialize\G.Extensions.XmlSerialize.csproj", "{AB6D33C9-F238-4F6C-B027-1E3DAE66C9B9}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Modules", "Modules", "{C479E4E3-E65B-D65F-2479-E46A81E816F3}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.About", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.About\G.Modules.About.csproj", "{5881BB35-4A45-45C1-9EDC-084FABB49A4C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.About", "WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.About\G.Modules.About.csproj", "{5881BB35-4A45-45C1-9EDC-084FABB49A4C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Feedback", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Feedback\G.Modules.Feedback.csproj", "{7B1A204F-4A1E-43D5-AAB8-4E5935D9F40F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Feedback", "WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Feedback\G.Modules.Feedback.csproj", "{7B1A204F-4A1E-43D5-AAB8-4E5935D9F40F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Guide", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Guide\G.Modules.Guide.csproj", "{4FA76E3A-A6AF-439D-B795-5DCB189F079E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Guide", "WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Guide\G.Modules.Guide.csproj", "{4FA76E3A-A6AF-439D-B795-5DCB189F079E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Help", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Help\G.Modules.Help.csproj", "{7E61AE0F-2631-4545-9618-62D36F8CF36D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Help", "WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Help\G.Modules.Help.csproj", "{7E61AE0F-2631-4545-9618-62D36F8CF36D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Messages.Dialog", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Messages.Dialog\G.Modules.Messages.Dialog.csproj", "{A8082156-D210-4E06-8E3B-755E573D2B06}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Messages.Dialog", "WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Messages.Dialog\G.Modules.Messages.Dialog.csproj", "{A8082156-D210-4E06-8E3B-755E573D2B06}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Messages.Form", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Messages.Form\G.Modules.Messages.Form.csproj", "{5BCC1826-DA0C-46B2-B7D2-D4DE06382211}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Messages.Form", "WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Messages.Form\G.Modules.Messages.Form.csproj", "{5BCC1826-DA0C-46B2-B7D2-D4DE06382211}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Messages.Notice", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Messages.Notice\G.Modules.Messages.Notice.csproj", "{3FA9C00E-45D3-4F7D-B0DE-C02D1491B627}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Messages.Notice", "WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Messages.Notice\G.Modules.Messages.Notice.csproj", "{3FA9C00E-45D3-4F7D-B0DE-C02D1491B627}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Messages.Snack", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Messages.Snack\G.Modules.Messages.Snack.csproj", "{EABED0DE-DA01-4F2B-810C-4646F9AD2726}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Messages.Snack", "WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Messages.Snack\G.Modules.Messages.Snack.csproj", "{EABED0DE-DA01-4F2B-810C-4646F9AD2726}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Project", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Project\G.Modules.Project.csproj", "{20BBC596-D4A1-4A4E-BD1C-4E3B08AE1904}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Project", "WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Project\G.Modules.Project.csproj", "{20BBC596-D4A1-4A4E-BD1C-4E3B08AE1904}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Setting", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Setting\G.Modules.Setting.csproj", "{3408E6D2-E83F-4FCA-97E4-E5B0067C8F3D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Setting", "WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Setting\G.Modules.Setting.csproj", "{3408E6D2-E83F-4FCA-97E4-E5B0067C8F3D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.SplashScreen", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.SplashScreen\G.Modules.SplashScreen.csproj", "{48A8EF8D-E405-4EE3-9D1C-4EE84F286504}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.SplashScreen", "WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.SplashScreen\G.Modules.SplashScreen.csproj", "{48A8EF8D-E405-4EE3-9D1C-4EE84F286504}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Style", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Style\G.Modules.Style.csproj", "{562E3A76-5FB0-4F5B-8184-DA121FC6E2AD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Style", "WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Style\G.Modules.Style.csproj", "{562E3A76-5FB0-4F5B-8184-DA121FC6E2AD}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Theme", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Theme\G.Modules.Theme.csproj", "{9C43BBFC-B4EA-4F22-A200-E438EE2C066C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Modules.Theme", "WPF-VisionMaster\Source\WPF-Control\Source\Modules\G.Modules.Theme\G.Modules.Theme.csproj", "{9C43BBFC-B4EA-4F22-A200-E438EE2C066C}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presenters", "Presenters", "{1BA2DBEE-CCC9-D7EB-59FC-FFA38EAE7887}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Presenters.Common", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Presenters\G.Presenters.Common\G.Presenters.Common.csproj", "{34CAC013-B264-48D5-9B51-C6821EA01BBE}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Presenters.Common", "WPF-VisionMaster\Source\WPF-Control\Source\Presenters\G.Presenters.Common\G.Presenters.Common.csproj", "{34CAC013-B264-48D5-9B51-C6821EA01BBE}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Providers", "Providers", "{6F7776BC-6238-2FAC-D127-62F826C76E49}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Iocable", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Providers\G.Iocable\G.Iocable.csproj", "{5AFF2A45-FDC6-4A4A-B952-D2BB6A05F0D2}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Iocable", "WPF-VisionMaster\Source\WPF-Control\Source\Providers\G.Iocable\G.Iocable.csproj", "{5AFF2A45-FDC6-4A4A-B952-D2BB6A05F0D2}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{EA3A4B4F-D045-1A0B-6ED8-98153244ED8B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.AppPath", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.AppPath\G.Services.AppPath.csproj", "{E3B05809-7F90-4DBA-843D-BC09D8E2B9D4}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.AppPath", "WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.AppPath\G.Services.AppPath.csproj", "{E3B05809-7F90-4DBA-843D-BC09D8E2B9D4}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Common", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Common\G.Services.Common.csproj", "{907B4559-F805-45A5-8390-825CC7EAB270}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Common", "WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Common\G.Services.Common.csproj", "{907B4559-F805-45A5-8390-825CC7EAB270}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Identity", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Identity\G.Services.Identity.csproj", "{878839C0-A9E1-4DFA-A8AA-A1FD4F15D606}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Identity", "WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Identity\G.Services.Identity.csproj", "{878839C0-A9E1-4DFA-A8AA-A1FD4F15D606}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Logger", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Logger\G.Services.Logger.csproj", "{DBEDEA95-769F-4ADF-A48A-239409DCAAC0}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Logger", "WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Logger\G.Services.Logger.csproj", "{DBEDEA95-769F-4ADF-A48A-239409DCAAC0}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Mail", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Mail\G.Services.Mail.csproj", "{A5065161-F13E-45FD-9DC3-94D59328C48E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Mail", "WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Mail\G.Services.Mail.csproj", "{A5065161-F13E-45FD-9DC3-94D59328C48E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Message", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Message\G.Services.Message.csproj", "{34335C55-313F-416F-BC94-B23A019BC091}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Message", "WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Message\G.Services.Message.csproj", "{34335C55-313F-416F-BC94-B23A019BC091}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Operation", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Operation\G.Services.Operation.csproj", "{4EC6BFCC-D760-485C-8E3D-0E2C51CDFF38}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Operation", "WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Operation\G.Services.Operation.csproj", "{4EC6BFCC-D760-485C-8E3D-0E2C51CDFF38}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Project", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Project\G.Services.Project.csproj", "{F13CD8EA-E726-4E00-BD45-7F1085A91150}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Project", "WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Project\G.Services.Project.csproj", "{F13CD8EA-E726-4E00-BD45-7F1085A91150}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Serializable", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Serializable\G.Services.Serializable.csproj", "{E7626959-6DE0-4636-99C3-45B211534E0E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Serializable", "WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Serializable\G.Services.Serializable.csproj", "{E7626959-6DE0-4636-99C3-45B211534E0E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Setting", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Setting\G.Services.Setting.csproj", "{9BFEA28E-5F4A-4DF6-8113-392FB073FAFD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Services.Setting", "WPF-VisionMaster\Source\WPF-Control\Source\Services\G.Services.Setting\G.Services.Setting.csproj", "{9BFEA28E-5F4A-4DF6-8113-392FB073FAFD}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Styles", "Styles", "{36DFC88F-A5C1-42BB-402E-F1E8FB728A1F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Style", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Styles\G.Style\G.Style.csproj", "{AA406444-FE47-4EDB-950E-0F1FD6497812}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Style", "WPF-VisionMaster\Source\WPF-Control\Source\Styles\G.Style\G.Style.csproj", "{AA406444-FE47-4EDB-950E-0F1FD6497812}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Styles.Bootstrap", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Styles\G.Styles.Bootstrap\G.Styles.Bootstrap.csproj", "{2841778D-6C6E-491A-9D9E-3A59D613DB0C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Styles.Bootstrap", "WPF-VisionMaster\Source\WPF-Control\Source\Styles\G.Styles.Bootstrap\G.Styles.Bootstrap.csproj", "{2841778D-6C6E-491A-9D9E-3A59D613DB0C}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Themes", "Themes", "{51A284D8-9FD0-5E5F-62E4-84D2030E82E0}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Theme", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Theme\G.Theme.csproj", "{F4827038-0C0F-47F0-A03E-9C0A2FF6369B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Theme", "WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Theme\G.Theme.csproj", "{F4827038-0C0F-47F0-A03E-9C0A2FF6369B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Accent", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Accent\G.Themes.Colors.Accent.csproj", "{3BDF5268-2488-4CFC-B7EA-07930EDF0AB0}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Accent", "WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Accent\G.Themes.Colors.Accent.csproj", "{3BDF5268-2488-4CFC-B7EA-07930EDF0AB0}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Blue", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Blue\G.Themes.Colors.Blue.csproj", "{C1885DDE-9132-4DD7-9905-7FE17517AC09}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Blue", "WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Blue\G.Themes.Colors.Blue.csproj", "{C1885DDE-9132-4DD7-9905-7FE17517AC09}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Copper", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Copper\G.Themes.Colors.Copper.csproj", "{977FF5C3-533A-4EC2-AEF1-C2C5D54B3006}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Copper", "WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Copper\G.Themes.Colors.Copper.csproj", "{977FF5C3-533A-4EC2-AEF1-C2C5D54B3006}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Gray", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Gray\G.Themes.Colors.Gray.csproj", "{00F49CE9-FDD2-4A15-90C3-7174DEFA4399}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Gray", "WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Gray\G.Themes.Colors.Gray.csproj", "{00F49CE9-FDD2-4A15-90C3-7174DEFA4399}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Industrial", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Industrial\G.Themes.Colors.Industrial.csproj", "{15AA42E0-E6DD-4C44-8FD0-C83AD3097569}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Industrial", "WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Industrial\G.Themes.Colors.Industrial.csproj", "{15AA42E0-E6DD-4C44-8FD0-C83AD3097569}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Mineral", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Mineral\G.Themes.Colors.Mineral.csproj", "{5369E296-786C-434D-B09E-87D005AB8468}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Mineral", "WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Mineral\G.Themes.Colors.Mineral.csproj", "{5369E296-786C-434D-B09E-87D005AB8468}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Platform", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Platform\G.Themes.Colors.Platform.csproj", "{65F8108F-CD57-4F6B-AB9D-AF2053FB7494}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Platform", "WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Platform\G.Themes.Colors.Platform.csproj", "{65F8108F-CD57-4F6B-AB9D-AF2053FB7494}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Purple", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Purple\G.Themes.Colors.Purple.csproj", "{ED31D762-4974-4B4F-B674-2010C751BC3F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Purple", "WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Purple\G.Themes.Colors.Purple.csproj", "{ED31D762-4974-4B4F-B674-2010C751BC3F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Solid", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Solid\G.Themes.Colors.Solid.csproj", "{9FDF4ABA-DD15-4870-9621-450C45B312F3}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Solid", "WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Solid\G.Themes.Colors.Solid.csproj", "{9FDF4ABA-DD15-4870-9621-450C45B312F3}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Technology", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Technology\G.Themes.Colors.Technology.csproj", "{BDBAD850-6AA5-4DBC-AF88-09D1832F0FDD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Technology", "WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Technology\G.Themes.Colors.Technology.csproj", "{BDBAD850-6AA5-4DBC-AF88-09D1832F0FDD}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Web", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Web\G.Themes.Colors.Web.csproj", "{33857EB8-D0CC-4DFB-8587-1B3FC176DF15}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Themes.Colors.Web", "WPF-VisionMaster\Source\WPF-Control\Source\Themes\G.Themes.Colors.Web\G.Themes.Colors.Web.csproj", "{33857EB8-D0CC-4DFB-8587-1B3FC176DF15}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Windows", "Windows", "{46DBCE0A-DCF7-A414-3F90-18BD0D1FAD76}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Windows.Dialog", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Windows\G.Windows.Dialog\G.Windows.Dialog.csproj", "{C89FF5BC-F664-4CF9-824F-BC2ABA2643CD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Windows.Dialog", "WPF-VisionMaster\Source\WPF-Control\Source\Windows\G.Windows.Dialog\G.Windows.Dialog.csproj", "{C89FF5BC-F664-4CF9-824F-BC2ABA2643CD}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Windows.Main", "ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Windows\G.Windows.Main\G.Windows.Main.csproj", "{C46D3CE5-357E-4AB6-A4F9-89B168A94540}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G.Windows.Main", "WPF-VisionMaster\Source\WPF-Control\Source\Windows\G.Windows.Main\G.Windows.Main.csproj", "{C46D3CE5-357E-4AB6-A4F9-89B168A94540}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -1420,9 +1418,6 @@ Global
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
-		{4F509C0F-AE1D-486D-AEA5-1722A25CD393} = {B8EFCA5F-814F-285C-A8CB-F00F14650265}
-		{433D05D3-ACF0-44EB-B0F2-ABB9D5B449D5} = {B8EFCA5F-814F-285C-A8CB-F00F14650265}
-		{3A2AC3AD-F6E1-F4A6-108B-C39870410E4B} = {356D9C46-07F5-7F13-4EEF-5DD22B885BE8}
 		{B726EBC7-421D-6210-3C22-BE26DCC3943F} = {3A2AC3AD-F6E1-F4A6-108B-C39870410E4B}
 		{B2203A95-DF00-7846-6427-9C640F9C36D3} = {B726EBC7-421D-6210-3C22-BE26DCC3943F}
 		{DA6C77AE-CCDF-4697-A2C8-4B63D07FCA7E} = {B2203A95-DF00-7846-6427-9C640F9C36D3}
@@ -1539,7 +1534,7 @@ Global
 		{C46D3CE5-357E-4AB6-A4F9-89B168A94540} = {46DBCE0A-DCF7-A414-3F90-18BD0D1FAD76}
 	EndGlobalSection
 	GlobalSection(SharedMSBuildProjectFiles) = preSolution
-		ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\DataBases\G.DataBases.Share\G.DataBases.Share.projitems*{633e8707-0d79-4b0c-85bf-faa9cc849bc6}*SharedItemsImports = 5
-		ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\DataBases\G.DataBases.Share\G.DataBases.Share.projitems*{e632c5ad-676f-49ed-a572-2c0d60d27bb6}*SharedItemsImports = 5
+		WPF-VisionMaster\Source\WPF-Control\Source\DataBases\G.DataBases.Share\G.DataBases.Share.projitems*{633e8707-0d79-4b0c-85bf-faa9cc849bc6}*SharedItemsImports = 5
+		WPF-VisionMaster\Source\WPF-Control\Source\DataBases\G.DataBases.Share\G.DataBases.Share.projitems*{e632c5ad-676f-49ed-a572-2c0d60d27bb6}*SharedItemsImports = 5
 	EndGlobalSection
 EndGlobal

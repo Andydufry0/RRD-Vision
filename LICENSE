@@ -23,7 +23,7 @@ SOFTWARE.
 ---
 
 Third-Party Components:
-The WPF-VisionMaster framework (under ThirdParty/) is based on
+The WPF-VisionMaster framework (under WPF-VisionMaster/) is based on
 https://github.com/xingshuai0603/WPFVisionSolution by xingshuai0603,
-licensed under the MIT License. See ThirdParty/WPF-VisionMaster/LICENSE
+licensed under the MIT License. See WPF-VisionMaster/LICENSE
 for the original copyright notice.

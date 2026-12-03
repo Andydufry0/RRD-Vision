@@ -40,7 +40,7 @@
     <ProjectReference Include="..\..\WPF-Control\Source\Datas\G.Data.Test\G.Data.Test.csproj" />
     <ProjectReference Include="..\..\WPF-Control\Source\Extensions\G.Extensions.Geometry\G.Extensions.Geometry.csproj" />
     <!-- 自有算子程序集：画布据此把「RRD 产线算子」及各分类壳子挂进流程工具箱 -->
-    <ProjectReference Include="..\..\..\..\..\Source\RRD.NodeDatas.Custom\RRD.NodeDatas.Custom.csproj" />
+    <ProjectReference Include="..\..\..\..\CustomOperators\RRD.CustomOperators.csproj" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="IoTClient" Version="1.0.42" />

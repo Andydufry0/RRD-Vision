@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Product>RRD-Vision Custom Operators</Product>
+    <Description>RRD-Vision 自定义算子扩展接口</Description>
+    <Copyright>Copyright © RRD 2026</Copyright>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 引用开源视觉框架的核心库 -->
+    <ProjectReference Include="..\WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.OpenCV\G.VisionMaster.OpenCV.csproj" />
+    <ProjectReference Include="..\WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.NodeData\G.VisionMaster.NodeData.csproj" />
+    <ProjectReference Include="..\WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.NodeGroup\G.VisionMaster.NodeGroup.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OpenCvSharp4.runtime.win" Version="4.6.0.20220608" />
+  </ItemGroup>
+</Project>

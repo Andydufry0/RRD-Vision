@@ -8,7 +8,7 @@ using G.VisionMaster.OpenCV.Base;
 using OpenCvSharp;
 using System.ComponentModel.DataAnnotations;
 
-namespace RRD.NodeDatas.Custom;
+namespace RRD.CustomOperators;
 
 /// <summary>
 /// 示例算子：灰度阈值分割。

@@ -9,7 +9,7 @@ using OpenCvSharp;
 using System.ComponentModel.DataAnnotations;
 using System.IO;
 
-namespace RRD.NodeDatas.Custom;
+namespace RRD.CustomOperators;
 
 /// <summary>
 /// YoloDotNet 目标检测算子（预留骨架）。

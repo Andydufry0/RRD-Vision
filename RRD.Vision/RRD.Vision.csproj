@@ -29,13 +29,13 @@
 
   <ItemGroup>
     <!-- 引用开源视觉框架主程序 -->
-    <ProjectReference Include="..\..\ThirdParty\WPF-VisionMaster\Source\Apps\G.App.VisionMaster.OpenCV\G.App.VisionMaster.OpenCV.csproj" />
+    <ProjectReference Include="..\WPF-VisionMaster\Source\Apps\G.App.VisionMaster.OpenCV\G.App.VisionMaster.OpenCV.csproj" />
     <!-- 引用开源视觉框架核心库 -->
-    <ProjectReference Include="..\..\ThirdParty\WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.OpenCV\G.VisionMaster.OpenCV.csproj" />
-    <ProjectReference Include="..\..\ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Windows\G.Windows.Main\G.Windows.Main.csproj" />
-    <ProjectReference Include="..\..\ThirdParty\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.ApplicationBase\G.Extensions.ApplicationBase.csproj" />
-    <!-- 引用自定义算子库 -->
-    <ProjectReference Include="..\RRD.NodeDatas.Custom\RRD.NodeDatas.Custom.csproj" />
+    <ProjectReference Include="..\WPF-VisionMaster\Source\VisionMaster\G.VisionMaster.OpenCV\G.VisionMaster.OpenCV.csproj" />
+    <ProjectReference Include="..\WPF-VisionMaster\Source\WPF-Control\Source\Windows\G.Windows.Main\G.Windows.Main.csproj" />
+    <ProjectReference Include="..\WPF-VisionMaster\Source\WPF-Control\Source\Extensions\G.Extensions.ApplicationBase\G.Extensions.ApplicationBase.csproj" />
+    <!-- 引用自定义算子扩展库 -->
+    <ProjectReference Include="..\CustomOperators\RRD.CustomOperators.csproj" />
   </ItemGroup>
 
   <ItemGroup>

@@ -7,10 +7,10 @@ obj/
 
 # 样例演示资产（大体积图片/视频/演示模型，含 AGPL 许可的 YOLOv5 ONNX 模型，禁止再分发）
 # 需从原项目获取：https://github.com/xingshuai0603/WPFVisionSolution
-ThirdParty/WPF-VisionMaster/Source/Apps/G.App.VisionMaster.OpenCV/Assets/
-ThirdParty/WPF-VisionMaster/Source/VisionMaster/G.VisionMaster.Zoo.Halcon/Assets/
-ThirdParty/WPF-VisionMaster/Source/VisionMaster/G.VisionMaster.Zoo.Images/Assets/
-ThirdParty/WPF-VisionMaster/Source/VisionMaster/G.VisionMaster.Zoo.Videos/Assets/
+WPF-VisionMaster/Source/Apps/G.App.VisionMaster.OpenCV/Assets/
+WPF-VisionMaster/Source/VisionMaster/G.VisionMaster.Zoo.Halcon/Assets/
+WPF-VisionMaster/Source/VisionMaster/G.VisionMaster.Zoo.Images/Assets/
+WPF-VisionMaster/Source/VisionMaster/G.VisionMaster.Zoo.Videos/Assets/
 stuck.dmp
 
 # 发布产物（可执行包只上传到 Release，不进源码分支）

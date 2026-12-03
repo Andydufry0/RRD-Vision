@@ -19,7 +19,7 @@ using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Linq;
 
-namespace RRD.NodeDatas.Custom;
+namespace RRD.CustomOperators;
 
 /// <summary>
 /// RRD 自有分类的标记接口：实现该接口的算子会出现在左侧「RRD 产线算子」栏。

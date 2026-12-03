@@ -13,7 +13,7 @@ public class OpenCVVisionDiagramData : VisionDiagramDataBase
     {
         List<INodeDataGroup> groups = typeof(OpenCVSrcImageDataGroup).GetInstances<IImageDataGroup>()
             // 自有算子程序集：其内每个分类壳子会扫描本程序集的算子，与框架分类同名合并
-            .Concat(typeof(RRD.NodeDatas.Custom.RrdDataGroup).GetInstances<IImageDataGroup>())
+            .Concat(typeof(RRD.CustomOperators.RrdDataGroup).GetInstances<IImageDataGroup>())
             .Concat(this.CreateLocalNodeGroups())
             .OrderBy(x => x.Order)
             .ToList();
