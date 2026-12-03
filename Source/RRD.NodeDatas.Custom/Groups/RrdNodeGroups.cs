@@ -13,6 +13,8 @@ using G.VisionMaster.NodeGroup.Groups.Preprocessings;
 using G.VisionMaster.NodeGroup.Groups.SrcImages;
 using G.VisionMaster.NodeGroup.Groups.Takeoffs;
 using G.VisionMaster.NodeGroup.Groups.TemplateMatchings;
+using G.VisionMaster.OpenCV.Base;
+using G.VisionMaster.OpenCV.NodeDataGroups;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Linq;
@@ -80,6 +82,17 @@ public class RrdTemplateMatchingDataGroup : TemplateMatchingDataGroup
 /// <summary>对象识别模块分类壳子</summary>
 public class RrdDetectorDataGroup : DetectorDataGroup
 {
+}
+
+/// <summary>
+/// 特征识别模块分类壳子。
+/// 注意：框架该分组把程序集写死成 typeof(IFeatureDetectorOpenCVNodeData).Assembly，继承改不掉，
+/// 必须覆盖 CreateNodeDatas 指向本程序集，否则扫出来的还是框架自己那批算子。
+/// </summary>
+public class RrdFeatureDetectorDataGroup : FeatureDetectorDataGroup
+{
+    protected override IEnumerable<INodeData> CreateNodeDatas()
+        => this.GetType().Assembly.GetInstances<IFeatureDetectorOpenCVNodeData>().OrderBy(x => x.Order);
 }
 
 /// <summary>其他模块分类壳子</summary>

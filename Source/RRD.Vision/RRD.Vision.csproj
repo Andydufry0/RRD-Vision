@@ -16,6 +16,8 @@
     <SatelliteResourceLanguages>zh-Hans</SatelliteResourceLanguages>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
     <ErrorReport>none</ErrorReport>
+    <!-- exe 文件图标：复用框架仓库里唯一的图标源，不复制 -->
+    <ApplicationIcon>..\..\ThirdParty\WPF-VisionMaster\Document\logo.ico</ApplicationIcon>
   </PropertyGroup>
 
   <ItemGroup>

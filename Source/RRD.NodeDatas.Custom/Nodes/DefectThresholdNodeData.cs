@@ -28,11 +28,14 @@ namespace RRD.NodeDatas.Custom;
 /// 4. 重写 Invoke，写自己的算法，用 this.OK(...) / this.Error(图, "原因") 返回。
 ///
 /// 分类接口对照表（实现哪个就进哪一栏）：
+///   ISrcImageGroupableNodeData       → 图像数据源（读图类，基类不同，不用 OpenCVNodeDataBase）
 ///   IPreprocessingGroupableNodeData → 图像预处理模块
 ///   IBlurGroupableNodeData          → 滤波模块
 ///   ITakeoffGroupableNodeData       → 图像分割提取模块
 ///   IMorphologyGroupableNodeData    → 形态学模块
+///   IConditionGroupableNodeData     → 逻辑模块
 ///   IDetectorGroupableNodeData      → 对象识别模块
+///   IFeatureDetectorOpenCVNodeData  → 特征识别模块
 ///   ITemplateMatchingGroupableNodeData → 模板匹配模块
 ///   IOtherGroupableNodeData         → 其他模块
 ///   IOutputGroupableNodeData        → 结果输出模块

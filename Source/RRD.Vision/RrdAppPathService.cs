@@ -34,4 +34,7 @@ public class RrdAppPathService : AppPathServce
 
     /// <summary>无登录系统，用户目录直接用 Default（子目录自动跟随）</summary>
     public override string UserPath => Default;
+
+    /// <summary>用户数据目录：基类会拼成 Default\Data（即 Data\Data），改为落到 Template，存放 diagramtemplates.json</summary>
+    public override string UserData => Sub("Template");
 }
