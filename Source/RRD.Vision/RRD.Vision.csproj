@@ -16,9 +16,16 @@
     <SatelliteResourceLanguages>zh-Hans</SatelliteResourceLanguages>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
     <ErrorReport>none</ErrorReport>
-    <!-- exe 文件图标：复用框架仓库里唯一的图标源，不复制 -->
-    <ApplicationIcon>..\..\ThirdParty\WPF-VisionMaster\Document\logo.ico</ApplicationIcon>
+    <!-- 产品图标：exe 文件图标、窗口与任务栏图标统一用 rrd.ico -->
+    <ApplicationIcon>rrd.ico</ApplicationIcon>
   </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 随程序输出到 exe 同级目录，供窗口图标加载 -->
+    <None Update="rrd.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
 
   <ItemGroup>
     <!-- 引用开源视觉框架主程序 -->

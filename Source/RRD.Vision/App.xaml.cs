@@ -5,6 +5,7 @@ using G.Services.Setting;
 using G.Themes.Colors;
 using G.VisionMaster.NodeData;
 using Microsoft.Extensions.DependencyInjection;
+using System.Windows.Media.Imaging;
 
 namespace RRD.Vision;
 
@@ -94,7 +95,12 @@ public partial class App : ApplicationBase
         // 工业做法：直接引用开源框架的主窗口，零拷贝、单一来源
         var window = new G.App.VisionMaster.OpenCV.MainWindow();
         // 覆盖开源框架样式里的 {h:Logo} 图标（本地值优先于样式 Setter）
-        window.Icon = null;
+        // OnLoad 立即解码并释放文件句柄，避免占用 exe 目录下的 rrd.ico；取最大帧，小尺寸由系统缩放
+        string iconPath = Path.Combine(AppContext.BaseDirectory, "rrd.ico");
+        window.Icon = File.Exists(iconPath)
+            ? new IconBitmapDecoder(new Uri(iconPath), BitmapCreateOptions.None, BitmapCacheOption.OnLoad)
+                .Frames.OrderByDescending(x => x.PixelWidth).First()
+            : null;
         return window;
     }
 }
