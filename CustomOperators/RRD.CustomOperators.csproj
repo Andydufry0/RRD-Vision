@@ -6,6 +6,7 @@
     <Description>RRD-Vision 自定义算子扩展接口</Description>
     <Copyright>Copyright © RRD 2026</Copyright>
     <Version>1.0.0</Version>
+    <NoWarn>$(NoWarn);CS8632</NoWarn>
   </PropertyGroup>
 
   <ItemGroup>
@@ -17,5 +18,19 @@
 
   <ItemGroup>
     <PackageReference Include="OpenCvSharp4.runtime.win" Version="4.6.0.20220608" />
+    <!-- RapidOcrNet（Apache-2.0，源码集成于 Nodes/ 目录）的图像与轮廓依赖 -->
+    <PackageReference Include="SkiaSharp" Version="3.119.1" />
+    <PackageReference Include="Clipper2" Version="2.0.0" />
+    <!-- ONNX Runtime 推理引擎：managed 绑定保留，native 让位给 GPU 包。
+         GPU 包 = CUDA 12 构建（匹配 CUDA 12.x 驱动环境）；无 GPU 机器仍可正常走 CPU 推理 -->
+    <PackageReference Include="Microsoft.ML.OnnxRuntime" Version="1.24.4" ExcludeAssets="native" />
+    <PackageReference Include="Microsoft.ML.OnnxRuntime.Gpu" Version="1.24.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- PP-OCRv5 中文模型与字典以 Content 声明：源文件在 Models\，复制到输出 models\ 目录（随项目引用传递到主程序） -->
+    <Content Include="Models\ch_PP-OCRv5_det_mobile.onnx;Models\ch_PP-OCRv5_rec_mobile.onnx;Models\ch_PP-LCNet_x0_25_textline_ori_cls_mobile.onnx;Models\ppocrv5_ch_dict.txt"
+             CopyToOutputDirectory="PreserveNewest"
+             Link="models\%(Filename)%(Extension)" />
   </ItemGroup>
 </Project>

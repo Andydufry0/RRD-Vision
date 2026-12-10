@@ -13,7 +13,8 @@
 
 | 文件 / 目录 | 允许的操作 |
 | --- | --- |
-| `CustomOperators/Nodes/*.cs` | 新增算子文件、修改算子实现（按第 2—4 章规范） |
+| `CustomOperators/Nodes/**/*.cs` | 按算子建子目录并新增算子文件、修改算子实现（按第 2—4 章规范） |
+| `CustomOperators/Models/` | 算子所需的模型资产（仅存放模型文件，经用户批准新增） |
 | `CustomOperators/Groups/RrdNodeGroups.cs` | 仅在新增独立分组时添加分组壳子 |
 | `CustomOperators/RRD.CustomOperators.csproj` | 仅在算子确需第三方库时添加 `PackageReference` |
 | `CustomOperators/README.md` | 与代码同步更新本文档 |
@@ -31,7 +32,7 @@
 
 ### 行为红线
 
-1. 不新建解决方案、工程或文件夹；不移动 / 重命名 / 删除任何现有文件。
+1. 不新建解决方案、工程或文件夹（`CustomOperators/Nodes/` 下按算子建子目录是唯一例外）；不移动 / 重命名 / 删除任何现有文件（同一算子目录内整理除外，移动后须同步更新本文档）。
 2. 不引入与算子功能无关的依赖；添加 NuGet 包前先说明理由并征得用户同意。
 3. 不修改框架源码。若产品需求确实要求改框架（如界面定制），必须先向用户说明并获得明确批准；批准后的改动处必须加 `RRD 定制` 注释并同步记录到本文档（先例：框架 `ZoomboxCursors.cs` 的光标定制）。
 4. 不执行 `git commit` / `git push` 等写操作，除非用户明确要求。
@@ -42,9 +43,16 @@
 
 ```
 CustomOperators/
-├─ Nodes/                         算子文件，日常只在这里新增文件
-│  ├─ DefectThresholdNodeData.cs  模板算子（复制它）
-│  └─ YoloDotNetDetectNodeData.cs 推理类算子骨架
+├─ Nodes/                         算子文件，一个算子一个子目录
+│  ├─ DefectThreshold/            模板算子（复制整个目录或只复制 .cs）
+│  │  └─ DefectThresholdNodeData.cs
+│  ├─ YoloDotNet/                 推理类算子骨架
+│  │  └─ YoloDotNetDetectNodeData.cs
+│  └─ PaddleOcr/                  百度飞桨 PaddleOCR（CPU/GPU 可切换）
+│     ├─ PaddleOcrNodeData.cs     算子本体
+│     └─ RapidOcrNet*.cs 等 16 个 RapidOcrNet 库源码（Apache-2.0，推理底座）
+├─ Models/                        模型资产（用户批准新增）
+│  └─ ch_PP-OCRv5_*.onnx 等 4 个  PP-OCRv5 中文模型与字典（csproj Content 声明复制到输出 models\ 目录）
 ├─ Groups/                        分类壳子，一般不用动
 │  └─ RrdNodeGroups.cs            「RRD 产线算子」栏 + 并入框架分类的壳子
 └─ RRD.CustomOperators.csproj     工程文件（只有加三方库时才需要改）
@@ -52,7 +60,7 @@ CustomOperators/
 
 ## 2. 三步新增一个算子
 
-1. 复制 [Nodes/DefectThresholdNodeData.cs](Nodes/DefectThresholdNodeData.cs)，粘贴到 `Nodes/` 下，**文件名改成类名**（类名保持 `xxxNodeData` 的命名习惯）。
+1. 在 `Nodes/` 下新建一个以算子命名的子目录（例如 `Nodes/MyDetector/`），复制 [Nodes/DefectThreshold/DefectThresholdNodeData.cs](Nodes/DefectThreshold/DefectThresholdNodeData.cs) 进去，**文件名改成类名**（类名保持 `xxxNodeData` 的命名习惯）。子目录里的 `.cs` 会被 SDK 风格工程自动收录，不需要改 `.csproj`。
 2. 改类名、改 `[Display]` 的 `Name / GroupName / Description / Order`，保留或换一个分类接口。
 3. 在 `Invoke` 方法里写算法，用 `this.OK(...)` / `this.Error(...)` 返回，编译运行即可。
 
@@ -196,6 +204,47 @@ public int KernelSize
 - 平台固定为 **x64 / win**（`net9.0-windows`）。
 - 依赖原生 DLL 的库（如 OpenCV、ONNX Runtime）必须同时引入带 `runtime.win` 的运行时包，否则运行时报找不到 DLL。
 - 重模型/会话不要放在 `Invoke` 里每次创建，应在参数 setter 里释放旧会话、按需懒加载（参考 `YoloDotNetDetectNodeData` 的注释）。
+
+### 5.1 PaddleOCR（百度飞桨）专用说明
+
+`PaddleOcrNodeData` 跑的是 **PP-OCRv5 中文 ONNX 模型 + ONNX Runtime 推理引擎**，支持 **CPU / GPU(CUDA) / GPU(TensorRT) 三档推理设备切换**（属性面板下拉，默认 CPU）。csproj 里相关引用：
+
+| 引用 | 作用 |
+| --- | --- |
+| `Microsoft.ML.OnnxRuntime` 1.24.4（`ExcludeAssets="native"`） | ONNX Runtime managed 绑定；native 让位给 GPU 包，避免同名 `onnxruntime.dll` 抢位 |
+| `Microsoft.ML.OnnxRuntime.Gpu` 1.24.4 | ONNX Runtime 原生库（**CUDA 12 构建**，含 CUDA/TensorRT EP；无显卡机器仍可正常走 CPU） |
+| `SkiaSharp` 3.119.1 | 图像处理（Mat ↔ SKBitmap 零拷贝包装、中文绘制） |
+| `Clipper2` 2.0.0 | 文本框轮廓后处理 |
+| `Content Include="Models\*.onnx;..."` | 模型 4 文件复制到输出 `models\` 目录，并随项目引用传递到主程序 |
+
+**为什么用 RapidOcrNet 源码而不是 PaddleOCRSharp：**
+PaddleOCRSharp 的 NuGet 原生库（`paddle.runtime.win_x64`）是**纯 CPU 构建**，GPU 版要求自行编译 C++，产线部署不现实。ONNX Runtime 官方 GPU 包开箱即用（`AppendExecutionProvider_CUDA` 一行代码切 GPU），但 NuGet 上的 RapidOcrNet 包（3.x/4.x）全部绑定 ONNX Runtime 1.27+（CUDA 13 构建，与本机 CUDA 12.x 驱动不兼容）。因此把 RapidOcrNet 4.2.0 源码（Apache-2.0，15 个 `.cs`，随 `Nodes/` 分发）直接集成，并把 ONNX Runtime 钉在 **1.24.4（CUDA 12 构建）**——实测 RTX 5070 上 CPU/CUDA 双通路识别全部正确。
+
+**模型文件（`Models/` 下 4 个，共约 22MB）：**
+`ch_PP-OCRv5_det_mobile.onnx`（检测）、`ch_PP-LCNet_x0_25_textline_ori_cls_mobile.onnx`（方向分类）、`ch_PP-OCRv5_rec_mobile.onnx`（识别）、`ppocrv5_ch_dict.txt`（字典）。由 csproj 的 `Content` 声明复制到输出 `models\` 目录（与 Paddle 时代原生 DLL 的复制机制相同）；算子运行时从 `AppContext.BaseDirectory\models\` 加载，缺失时报"缺少模型文件"。
+
+**推理设备与回落机制（写进了 `PaddleOcrNodeData` 注释）：**
+- 属性「推理设备」下拉：`Cpu`（默认）/ `GpuCuda` / `GpuTensorRT`；
+- GPU 档初始化失败自动沿 **TensorRT → CUDA → CPU** 链回落，并在识别消息里提示实际生效的设备（如"所选设备不可用，已自动回落到 CPU"）；
+- CUDA 档要求 NVIDIA 显卡 + CUDA 12 运行库；TensorRT 档还需另行安装 TensorRT 库（ONNX Runtime GPU 包自带 TensorRT EP 适配层，但没有 TensorRT 本体），且 TensorRT EP 必须同时注册 CUDA EP 作为兜底（代码已处理）；
+- 引擎（三个 ONNX 会话）静态复用全程序共享，设备/线程参数变化时重建；推理非线程安全，全程持锁串行；
+- 识别结果除画到输出图外，还写入只读属性 `OcrText`（全文）、`OcrDetail`（分块明细）、`TextBlockCount`，下游算子可用 `IVisionNodeData` 取值；
+- 多行文本识别走线程池并行（`RecMaxDegreeOfParallelism = -1`，实测比串行快约 1/3）。
+
+**ROI 区域识别（2026-12-04 新增，写进了 `PaddleOcrNodeData` 注释）：**
+- 属性「ROI范围」是基类 `ROINodeData` 自带的（支持 绘制 / 输入 / 继承 三种模式），设置后算子**先裁剪子图再识别**——只检测 ROI 内的字符，识别框坐标自动平移回全图（输出图预览、`OcrDetail` 里的坐标都是全图坐标）；
+- 未设置 ROI（默认）或 ROI 无效（空框 / 宽高 <1 / 完全在图像外）时全图识别，行为与原来完全一致；ROI 与图像只有部分交集时自动钳制到边界内；
+- 识别消息里会带出 ROI 生效标记（如 `OCR 完成（CPU）：识别到 2 个文本块，ROI(100,80 400×300)`）。
+
+**实测数据（RTX 5070 Laptop 8GB，PP-OCRv5 det mobile 单模型，输入 1×3×640×640）：**
+
+| 设备 | 会话创建 | 推理耗时 | 显存占用 | 备注 |
+| --- | --- | --- | --- | --- |
+| CPU | 68ms | 34~42ms | 0 | 默认档，任何机器可用 |
+| GPU(CUDA) | 80ms | **4ms** | +131~263MB | `onnxruntime_providers_cuda.dll` 实际加载 |
+| GPU(TensorRT) | 359~654ms | **2~3ms** | +870MB | 首次推理构建引擎 **21~25 秒**，之后极快 |
+
+结论：单模型推理 GPU 比 CPU 快约 10 倍，但整条 OCR 流水线（det+cls+rec 三模型 + 图像预处理/后处理 + 多行调度）的总耗时差距明显缩小——多行大图实测 CPU 369ms / CUDA 379ms，瓶颈在 CPU 侧的预处理与后处理。因此默认 CPU，需要压榨单帧耗时的固定产线可选 CUDA；TensorRT 仅建议模型与输入尺寸长期固定的场景（首次构建引擎耗时较长）。
 
 ## 6. 编译与运行
 
